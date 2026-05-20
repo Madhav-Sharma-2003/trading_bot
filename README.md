@@ -77,6 +77,8 @@ python cli.py --symbol BTCUSDT --side BUY --order-type STOP_MARKET --quantity 0.
 | `--order-type` | Yes      | MARKET or LIMIT                    |
 | `--quantity`   | Yes      | Order quantity e.g. 0.01           |
 | `--price`      | No*      | Required for LIMIT orders          |
+| `--order-type` | Yes      | MARKET, LIMIT, or STOP_MARKET     |
+| `--stop-price` | No*      | Required for STOP_MARKET orders   |
 
 
 ## Validation Rules
