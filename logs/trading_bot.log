@@ -1,0 +1,119 @@
+2026-05-20 15:25:57 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None}
+2026-05-20 15:25:57 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:25:57 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:25:57 | DEBUG    | validators | Order type validated: MARKET
+2026-05-20 15:25:57 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:25:58 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:25:58 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-20 15:26:00 | ERROR    | orders | Binance API error: 401 - Invalid API-key, IP, or permissions for action
+2026-05-20 15:26:00 | ERROR    | cli | Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-20 15:27:10 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None}
+2026-05-20 15:27:10 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:27:10 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:27:10 | DEBUG    | validators | Order type validated: MARKET
+2026-05-20 15:27:10 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:27:12 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:27:12 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-20 15:27:13 | ERROR    | orders | Binance API error: 401 - Invalid API-key, IP, or permissions for action
+2026-05-20 15:27:13 | ERROR    | cli | Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-20 15:31:06 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None}
+2026-05-20 15:31:06 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:31:06 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:31:06 | DEBUG    | validators | Order type validated: MARKET
+2026-05-20 15:31:06 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:31:07 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:31:07 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-20 15:31:09 | INFO     | orders | Order response: {'orderId': 13167278859, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7f87250efee804a6173d08', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779271269069}
+2026-05-20 15:31:52 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'HOLD', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None}
+2026-05-20 15:31:52 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:31:52 | ERROR    | cli | Validation failed: Invalid side: 'HOLD'. Must be BUY or SELL.
+2026-05-20 15:32:01 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': None}
+2026-05-20 15:32:01 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:32:01 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:32:01 | DEBUG    | validators | Order type validated: LIMIT
+2026-05-20 15:32:01 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:32:01 | ERROR    | cli | Validation failed: Price is required for LIMIT orders.
+2026-05-20 15:32:56 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': None}
+2026-05-20 15:32:56 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:32:56 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:32:56 | DEBUG    | validators | Order type validated: LIMIT
+2026-05-20 15:32:56 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:32:56 | ERROR    | cli | Validation failed: Price is required for LIMIT orders.
+2026-05-20 15:33:03 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '-5', 'price': None}
+2026-05-20 15:33:03 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:33:03 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:33:03 | DEBUG    | validators | Order type validated: MARKET
+2026-05-20 15:33:03 | ERROR    | cli | Validation failed: Quantity must be greater than 0. Got: -5.0
+2026-05-20 15:33:10 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': '150000'}
+2026-05-20 15:33:10 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:33:10 | DEBUG    | validators | Side validated: SELL
+2026-05-20 15:33:10 | DEBUG    | validators | Order type validated: LIMIT
+2026-05-20 15:33:10 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:33:10 | DEBUG    | validators | Price validated: 150000.0
+2026-05-20 15:33:11 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:33:11 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 150000.0, 'timeInForce': 'GTC'}
+2026-05-20 15:33:13 | INFO     | orders | Order response: {'orderId': 13167286234, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJb112f36459abd0082fa89b', 'price': '150000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779271393010}
+2026-05-20 15:33:21 | INFO     | cli | CLI input received: {'symbol': 'XYZ123', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None}
+2026-05-20 15:33:21 | DEBUG    | validators | Symbol validated: XYZ123
+2026-05-20 15:33:21 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:33:21 | DEBUG    | validators | Order type validated: MARKET
+2026-05-20 15:33:21 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:33:22 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:33:22 | INFO     | orders | Placing order | Request: {'symbol': 'XYZ123', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-20 15:33:24 | ERROR    | orders | Binance API error: 400 - Invalid symbol.
+2026-05-20 15:33:24 | ERROR    | cli | Order failed: APIError(code=-1121): Invalid symbol.
+2026-05-20 15:38:29 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.01', 'price': None}
+2026-05-20 15:38:29 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:38:29 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:38:29 | DEBUG    | validators | Order type validated: MARKET
+2026-05-20 15:38:29 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:38:30 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:38:30 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-05-20 15:38:32 | INFO     | orders | Order response: {'orderId': 13167303025, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJcc09681e5cba8cc7a5a774', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779271711904}
+2026-05-20 15:38:33 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'LIMIT', 'quantity': '0.01', 'price': '80000'}
+2026-05-20 15:38:33 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:38:33 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:38:33 | DEBUG    | validators | Order type validated: LIMIT
+2026-05-20 15:38:33 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:38:33 | DEBUG    | validators | Price validated: 80000.0
+2026-05-20 15:38:34 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:38:34 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 80000.0, 'timeInForce': 'GTC'}
+2026-05-20 15:38:35 | INFO     | orders | Order response: {'orderId': 13167303219, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ246357ff50b2a205937117', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779271715799}
+2026-05-20 15:43:45 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '80000'}
+2026-05-20 15:43:45 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:43:45 | DEBUG    | validators | Side validated: SELL
+2026-05-20 15:43:45 | DEBUG    | validators | Order type validated: STOP_MARKET
+2026-05-20 15:43:45 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:43:45 | DEBUG    | validators | Stop price validated: 80000.0
+2026-05-20 15:43:46 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:43:46 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 80000.0}
+2026-05-20 15:43:47 | ERROR    | orders | Binance API error: 400 - Order would immediately trigger.
+2026-05-20 15:43:47 | ERROR    | cli | Order failed: APIError(code=-2021): Order would immediately trigger.
+2026-05-20 15:44:29 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '95000'}
+2026-05-20 15:44:29 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:44:29 | DEBUG    | validators | Side validated: SELL
+2026-05-20 15:44:29 | DEBUG    | validators | Order type validated: STOP_MARKET
+2026-05-20 15:44:29 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:44:29 | DEBUG    | validators | Stop price validated: 95000.0
+2026-05-20 15:44:31 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:44:31 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 95000.0}
+2026-05-20 15:44:32 | ERROR    | orders | Binance API error: 400 - Order would immediately trigger.
+2026-05-20 15:44:32 | ERROR    | cli | Order failed: APIError(code=-2021): Order would immediately trigger.
+2026-05-20 15:44:41 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '110000'}
+2026-05-20 15:44:41 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:44:41 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:44:41 | DEBUG    | validators | Order type validated: STOP_MARKET
+2026-05-20 15:44:41 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:44:41 | DEBUG    | validators | Stop price validated: 110000.0
+2026-05-20 15:44:42 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:44:42 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 110000.0}
+2026-05-20 15:44:44 | INFO     | orders | Order response: {'algoId': 1000000080386617, 'clientAlgoId': 'x-Cb7ytekJ24acf3d93314c851e2cd44', 'algoType': 'CONDITIONAL', 'orderType': 'STOP_MARKET', 'symbol': 'BTCUSDT', 'side': 'BUY', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '110000.00', 'price': '0.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1779272083926, 'updateTime': 1779272083926, 'triggerTime': 0, 'goodTillDate': 0}
+2026-05-20 15:48:37 | INFO     | cli | CLI input received: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'STOP_MARKET', 'quantity': '0.01', 'price': None, 'stop_price': '110000'}
+2026-05-20 15:48:37 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-20 15:48:37 | DEBUG    | validators | Side validated: BUY
+2026-05-20 15:48:37 | DEBUG    | validators | Order type validated: STOP_MARKET
+2026-05-20 15:48:37 | DEBUG    | validators | Quantity validated: 0.01
+2026-05-20 15:48:37 | DEBUG    | validators | Stop price validated: 110000.0
+2026-05-20 15:48:40 | INFO     | client | Binance testnet client initialized
+2026-05-20 15:48:40 | INFO     | orders | Placing order | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 110000.0}
+2026-05-20 15:48:42 | INFO     | orders | Order response: {'algoId': 1000000080389481, 'clientAlgoId': 'x-Cb7ytekJb692f9e1067b99ac5f42d0', 'algoType': 'CONDITIONAL', 'orderType': 'STOP_MARKET', 'symbol': 'BTCUSDT', 'side': 'BUY', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '110000.00', 'price': '0.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1779272321786, 'updateTime': 1779272321786, 'triggerTime': 0, 'goodTillDate': 0}
