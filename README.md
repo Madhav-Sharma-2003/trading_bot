@@ -88,7 +88,7 @@ python cli.py --symbol BTCUSDT --side BUY --order-type STOP_MARKET --quantity 0.
 - Order type must be MARKET or LIMIT
 - Quantity must be greater than 0
 - Price is required for LIMIT orders and must be greater than 0
-
+- Stop price is required for STOP_MARKET orders and must be greater than 0
 
 ## Logging
 
